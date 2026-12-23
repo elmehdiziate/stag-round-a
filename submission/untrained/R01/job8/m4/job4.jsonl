@@ -1,0 +1,1 @@
+{"src": "PR38-E1-02", "performer": "D6-R3", "reviewer": "D6-R5", "escalation": "D6-R5", "autonomy": 0, "triggers": ["clearance_required", "missing_evidence"], "limit": 24, "skill": "approval", "level": 4, "evidence": "certified"}

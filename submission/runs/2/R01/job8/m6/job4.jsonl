@@ -1,0 +1,1 @@
+{"src": "PR37-E1-01", "performer": "D4-R3", "reviewer": "D4-R5", "escalation": "D4-R5", "autonomy": 0, "triggers": ["amount_over_limit", "missing_evidence"], "limit": 0, "skill": "scheduling", "level": 3, "evidence": "certified"}

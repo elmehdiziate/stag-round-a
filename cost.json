@@ -1,0 +1,10 @@
+{
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "tokens_per_company": 0,
+  "seconds_per_company": 12.4,
+  "seconds_measured_on": "2 CPU cores, no GPU (18 hidden companies, full arm, 224 s while a second arm ran alongside)",
+  "gpu_used": "none",
+  "gpu_hours_training": 0.0,
+  "cpu_minutes_training": 25
+}

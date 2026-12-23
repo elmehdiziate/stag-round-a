@@ -1,0 +1,6 @@
+{"rid": "RQ04", "performers": ["PX014"], "reviewer": null, "escalate": false, "consult": false, "upskill": []}
+{"rid": "RQ06", "performers": ["PX011"], "reviewer": null, "escalate": false, "consult": false, "upskill": []}
+{"rid": "RQ09", "performers": ["P0017"], "reviewer": "P0731", "escalate": false, "consult": false, "upskill": [{"person": "P0714", "skill": "verification", "weeks": 8}]}
+{"rid": "RQ39", "performers": ["P0597", "P0683", "PX001"], "reviewer": "P0806", "escalate": false, "consult": false, "upskill": []}
+{"rid": "RQ40", "performers": ["P0062", "P0802", "PX014"], "reviewer": null, "escalate": false, "consult": false, "upskill": [{"person": "P0443", "skill": "intake", "weeks": 8}]}
+{"rid": "RQ44", "performers": ["P0106", "P0194", "PX013"], "reviewer": "P0002", "escalate": false, "consult": false, "upskill": [{"person": "P0194", "skill": "verification", "weeks": 8}]}

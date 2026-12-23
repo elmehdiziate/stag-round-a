@@ -1,0 +1,4 @@
+{"src": "PR26-E1-15", "keep": true, "mode": "humanize", "exception": true}
+{"src": "PR26-E2-13", "keep": true, "mode": "humanize", "exception": false}
+{"src": "PR26-E3-15", "keep": true, "mode": "humanize", "exception": false}
+{"src": "PR26-E4-17", "keep": true, "mode": "humanize", "exception": false}

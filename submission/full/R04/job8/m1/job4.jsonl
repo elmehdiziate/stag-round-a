@@ -1,0 +1,1 @@
+{"src": "PR26-E1-15", "performer": "D3-R1", "reviewer": "D3-R4", "escalation": "D3-R5", "autonomy": 0, "triggers": ["missing_evidence", "sensitive_case"], "limit": 24, "skill": "approval", "level": 3, "evidence": "certified"}

@@ -1,0 +1,7 @@
+{"rid": "RQ04", "performers": ["P0146"], "reviewer": "PX014", "escalate": false, "consult": false, "upskill": [{"person": "P0146", "skill": "exception_handling", "weeks": 8}]}
+{"rid": "RQ09", "performers": ["P0731"], "reviewer": null, "escalate": false, "consult": false, "upskill": [{"person": "P0714", "skill": "verification", "weeks": 8}]}
+{"rid": "RQ34", "performers": ["P0163", "P0385", "P0498"], "reviewer": "P0114", "escalate": false, "consult": false, "upskill": [{"person": "P0163", "skill": "scheduling", "weeks": 8}, {"person": "P0385", "skill": "scheduling", "weeks": 8}]}
+{"rid": "RQ38", "performers": ["P0017", "P0731"], "reviewer": null, "escalate": false, "consult": false, "upskill": [{"person": "P0731", "skill": "scheduling", "weeks": 8}, {"person": "P0714", "skill": "scheduling", "weeks": 8}]}
+{"rid": "RQ39", "performers": ["P0080", "P0683", "PX001"], "reviewer": "P0242", "escalate": false, "consult": false, "upskill": []}
+{"rid": "RQ44", "performers": ["P0106", "P0767", "PX013"], "reviewer": "P0002", "escalate": false, "consult": false, "upskill": []}
+{"rid": "RQ10", "performers": ["P0306"], "reviewer": "P0280", "escalate": false, "consult": false, "upskill": []}

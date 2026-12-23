@@ -1,0 +1,1 @@
+{"src": "PR25-E3-06", "performer": "D2-R1", "reviewer": "NONE", "escalation": "D2-R5", "autonomy": 0, "triggers": ["amount_over_limit", "clearance_required", "missing_evidence"], "limit": 0, "skill": "scheduling", "level": 3, "evidence": "certified"}

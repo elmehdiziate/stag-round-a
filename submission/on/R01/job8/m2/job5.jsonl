@@ -1,0 +1,3 @@
+{"src": "PR35-E1-05", "agent": "NEW", "reads": ["financial"], "capsule": ["CX032", "CX087"]}
+{"src": "PR37-E1-07", "agent": "NEW", "reads": ["operational"], "capsule": ["CX061", "CX086"]}
+{"src": "PR38-E2-03", "agent": "NEW", "reads": ["client_record"], "capsule": ["CX099", "CX148"]}

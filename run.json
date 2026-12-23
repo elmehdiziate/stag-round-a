@@ -1,0 +1,23 @@
+{
+  "team": "STAG",
+  "base_model": "none: no language model is called. Generic code tools plus small models trained on the training companies (scikit-learn gradient boosting and logistic regression).",
+  "method": "both",
+  "method_detail": "Scaffolded: a state-based pipeline of generic tools (vocabulary reader, log reader, rule reader, event reader, planner that calls the public simulator). Trained: per-job models fitted on data/train truth only (job 4 contract fields; job 6 pairwise gradient-boosted staffing ranker and reviewer chooser; job 7 process table). Per-company learning at run time from that company's own context/approver files (vocabulary, sponsor weighting, approver habits).",
+  "models": "eight: one small learned component per job where learning helps, one shared reader",
+  "tools": [
+    "vocabulary learner (synonyms from approved history)",
+    "log and rule readers",
+    "event reader",
+    "plan simulator (ctr2/simulate.py) used as a verifier inside plan search"
+  ],
+  "hosted_calls": false,
+  "gpu_needed": false,
+  "trained_on": "data/train (T01-T14) truth only; data/dev used only to measure; hidden companies never labelled by hand",
+  "how_to_run": [
+    "pip install scikit-learn numpy scipy",
+    "python -m stag2.run --set data/round_a --out submission/full",
+    "bash make_submission.sh data/round_a submission   # every folder",
+    "retrain (optional): python -m stag2.learn6 && python -m stag2.learn6gb && STAG_TRAIN_REV=1 python -m stag2.learn6gb && python -m stag2.learn4 && python -m stag2.learn7"
+  ],
+  "untrained_folder": "the same pipeline with every trained model switched off (STAG_UNTRAINED=1): hand-written rules only"
+}

@@ -1,0 +1,1 @@
+{"src": "PR33-E1-10", "performer": "D4-R1", "reviewer": "NONE", "escalation": "D4-R5", "autonomy": 0, "triggers": ["deadline_risk", "missing_evidence", "sensitive_case"], "limit": 0, "skill": "verification", "level": 3, "evidence": "certified"}

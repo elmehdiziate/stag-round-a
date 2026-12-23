@@ -1,0 +1,3 @@
+{"rid": "RQ21", "performers": ["P0101", "P0140"], "reviewer": null, "escalate": true, "consult": false, "upskill": [{"person": "P0140", "skill": "calculation", "weeks": 8}]}
+{"rid": "RQ41", "performers": ["P0049", "P0097"], "reviewer": null, "escalate": false, "consult": false, "upskill": []}
+{"rid": "RQ43", "performers": ["P0159", "P0231", "P0243"], "reviewer": null, "escalate": false, "consult": false, "upskill": [{"person": "P0231", "skill": "communication", "weeks": 8}, {"person": "P0038", "skill": "communication", "weeks": 8}]}

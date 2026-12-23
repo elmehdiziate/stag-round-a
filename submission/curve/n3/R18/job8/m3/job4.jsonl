@@ -1,0 +1,1 @@
+{"src": "PR15-E1-10", "performer": "D3-R1", "reviewer": "NONE", "escalation": "D3-R5", "autonomy": 0, "triggers": ["clearance_required", "missing_evidence", "sensitive_case"], "limit": 0, "skill": "verification", "level": 4, "evidence": "certified"}

@@ -1,0 +1,1 @@
+{"src": "PR40-E2-10", "performer": "D1-R3", "reviewer": "NONE", "escalation": "D1-R5", "autonomy": 0, "triggers": ["missing_evidence", "sensitive_case"], "limit": 0, "skill": "communication", "level": 4, "evidence": "certified"}
